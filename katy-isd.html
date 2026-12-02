@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P46XC3CV7D"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P46XC3CV7D');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P46XC3CV7D');
+document.addEventListener('submit',function(e){try{var f=e.target;gtag('event','generate_lead',{form_name:(f.querySelector('input[name=_subject]')||{}).value||'form',page_path:location.pathname});}catch(x){}},true);
+document.addEventListener('click',function(e){try{var a=e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a)return;gtag('event',a.href.indexOf('tel:')===0?'phone_click':'email_click',{link_url:a.href,page_path:location.pathname});}catch(x){}},true);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Property Management in Katy ISD | Memorial Leasing &amp; Management</title>
 <meta name="description" content="Katy property management and leasing for homes zoned to Katy ISD, including Katy, Cinco Ranch and parts of Fulshear.">
