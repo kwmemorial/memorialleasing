@@ -5,15 +5,15 @@
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-P46XC3CV7D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-P46XC3CV7D');
-document.addEventListener('submit',function(e){try{var f=e.target;gtag('event','generate_lead',{form_name:(f.querySelector('input[name=_subject]')||{}).value||'form',page_path:location.pathname});}catch(x){}},true);
+document.addEventListener('submit',function(e){var f=e.target;if(!f.action||f.action.indexOf('formspree')<0)return;e.preventDefault();var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.textContent='SENDING...';}var nm=(f.querySelector('input[name=_subject]')||{}).value||'form';fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){if(!r.ok)throw 0;var go=function(){location.href='/thank-you.html';};try{gtag('event','generate_lead',{form_name:nm,page_path:location.pathname,event_callback:go,transport_type:'beacon'});}catch(x){}setTimeout(go,800);}).catch(function(){if(b){b.disabled=false;b.textContent='TRY AGAIN';}var m=f.querySelector('.form-err');if(!m){m=document.createElement('p');m.className='form-err';m.style.cssText='color:#7A1620;margin:12px 0 0;font-size:14px';f.appendChild(m);}m.textContent='Sorry, that did not send. Please call us at 713.461.9393.';});},true);
 document.addEventListener('click',function(e){try{var a=e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a)return;gtag('event',a.href.indexOf('tel:')===0?'phone_click':'email_click',{link_url:a.href,page_path:location.pathname});}catch(x){}},true);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact | Memorial Leasing &amp; Management, Houston</title>
+<title>Contact | Memorial Leasing &amp; Management</title>
 <meta name="description" content="Contact Memorial Leasing &amp; Management at 1220 Augusta Dr., Suite 300, Houston, TX 77057 or 713.461.9393. Owners can request a free rental analysis.">
 <link rel="canonical" href="https://memorialleasing.com/contact.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Memorial Leasing &amp; Management">
-<meta property="og:title" content="Contact | Memorial Leasing &amp; Management, Houston">
+<meta property="og:title" content="Contact | Memorial Leasing &amp; Management">
 <meta property="og:description" content="Contact Memorial Leasing &amp; Management at 1220 Augusta Dr., Suite 300, Houston, TX 77057 or 713.461.9393. Owners can request a free rental analysis.">
 <meta property="og:url" content="https://memorialleasing.com/contact.html">
 <meta property="og:image" content="https://memorialleasing.com/assets/memorial-leasing-share.jpg">
