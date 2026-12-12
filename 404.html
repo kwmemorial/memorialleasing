@@ -8,12 +8,12 @@
 document.addEventListener('submit',function(e){var f=e.target;if(!f.action||f.action.indexOf('formspree')<0)return;e.preventDefault();var b=f.querySelector('button[type=submit]');if(b){b.disabled=true;b.textContent='SENDING...';}var nm=(f.querySelector('input[name=_subject]')||{}).value||'form';fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){if(!r.ok)throw 0;var nx=f.getAttribute('data-next')||'/thank-you.html';try{if(nx.indexOf('guide')>-1)localStorage.setItem('mlm_guide','sent');}catch(x){}var go=function(){location.href=nx;};var isG=nx.indexOf('guide')>-1;var lt=/Renter/.test(nm)?'renter':(/Agent/.test(nm)?'agent':'owner');try{if(isG){gtag('event','guide_signup',{form_name:nm,page_path:location.pathname,event_callback:go,transport_type:'beacon'});}else{gtag('event','generate_lead',{form_name:nm,lead_type:lt,page_path:location.pathname,event_callback:go,transport_type:'beacon'});}}catch(x){}setTimeout(go,800);}).catch(function(){if(b){b.disabled=false;b.textContent='TRY AGAIN';}var m=f.querySelector('.form-err');if(!m){m=document.createElement('p');m.className='form-err';m.style.cssText='color:#7A1620;margin:12px 0 0;font-size:14px';f.appendChild(m);}m.textContent='Sorry, that did not send. Please call us at 713.461.9393.';});},true);
 document.addEventListener('click',function(e){try{var a=e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a)return;gtag('event',a.href.indexOf('tel:')===0?'phone_click':'email_click',{link_url:a.href,page_path:location.pathname});}catch(x){}},true);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found | Memorial Leasing &amp; Management</title>
+<title>Houston Property Management Company | Memorial Leasing</title>
 <meta name="description" content="Full-service property management, leasing and investor services for Houston homeowners, from inside the Loop to the suburbs. Backed by KW Memorial.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Memorial Leasing &amp; Management">
-<meta property="og:title" content="Houston Property Management | Memorial Leasing">
+<meta property="og:title" content="Houston Property Management Company | Memorial Leasing">
 <meta property="og:description" content="Full-service property management, leasing and investor services for Houston homeowners, from inside the Loop to the suburbs. Backed by KW Memorial.">
 <meta property="og:url" content="https://memorialleasing.com/">
 <meta property="og:image" content="https://memorialleasing.com/assets/memorial-leasing-share.jpg">
@@ -106,6 +106,8 @@ img,video{max-width:100%}
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 44px; line-height: 1">500+</span><span style="font-size: 13px; line-height: 1.6; color: #4A4540">KW Memorial agents across Houston</span></div>
 <div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 44px; line-height: 1">1989</span><span style="font-size: 13px; line-height: 1.6; color: #4A4540">Serving all of Greater Houston</span></div>
 </div></div></section>
+<section style="max-width: 1100px; margin: 0 auto; padding: 56px 40px 0; text-align: center"><p style="margin: 0; font-size: 16px; line-height: 1.7; color: #4A4540; font-size: 17px">We manage homes in <a href="memorial-villages.html" style="color: #7A1620; border-bottom: 1px solid #7A1620">Memorial and the Memorial Villages</a>, <a href="energy-corridor.html" style="color: #7A1620; border-bottom: 1px solid #7A1620">the Energy Corridor</a>, <a href="inside-the-loop.html" style="color: #7A1620; border-bottom: 1px solid #7A1620">inside the Loop</a>, <a href="inside-beltway-8.html" style="color: #7A1620; border-bottom: 1px solid #7A1620">inside Beltway 8</a>, <a href="katy-isd.html" style="color: #7A1620; border-bottom: 1px solid #7A1620">Katy</a> and <a href="cy-fair-isd.html" style="color: #7A1620; border-bottom: 1px solid #7A1620">Cy-Fair</a>, and across Greater Houston. <a href="about.html" style="color: #7A1620; border-bottom: 1px solid #7A1620">Meet the owners of Memorial Leasing &amp; Management</a>.</p></section>
+
 
 
 <section style="max-width: 1360px; margin: 0 auto; padding: 120px 40px 40px; display: flex; flex-wrap: wrap; gap: 32px">
