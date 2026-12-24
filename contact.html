@@ -179,5 +179,7 @@ img,video{max-width:100%}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target);}});},{threshold:0.25});
 document.querySelectorAll('.mlm-reveal').forEach(function(el){io.observe(el);});}catch(err){}})();
 </script>
+<style>.mlm-vp{position:absolute;left:16px;bottom:16px;z-index:3;background:rgba(26,26,26,.7);color:#FBF9F6;border:1px solid rgba(251,249,246,.6);font:12px/1 'Jost',system-ui,sans-serif;letter-spacing:.15em;padding:10px 14px;cursor:pointer}.mlm-still *{animation-play-state:paused!important}.mlm-vp:focus-visible{outline:2px solid #FBF9F6;outline-offset:2px}</style>
+<script>(function(){try{var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;document.querySelectorAll("video[autoplay]").forEach(function(v){var par=v.parentElement;if(getComputedStyle(par).position==="static")par.style.position="relative";var b=document.createElement("button");b.type="button";b.className="mlm-vp";function set(){var p=v.paused;b.textContent=p?"PLAY VIDEO":"PAUSE VIDEO";document.documentElement.classList.toggle("mlm-still",p);}b.addEventListener("click",function(){if(v.paused){v.play();}else{v.pause();}set();});if(rm){v.removeAttribute("autoplay");v.pause();}set();par.appendChild(b);});}catch(e){}})();</script>
 </body>
 </html>
